@@ -48,7 +48,7 @@ grid plug           # build + deploy the current directory, prints the live URL
 grid open           # open it in the browser
 ```
 
-No account needed to try a one-off share: `grid plug ./index.html` drops a public link.
+Plugging needs a CloudGrid account. Sign in once with `grid login` (or set `CLOUDGRID_TOKEN`), then `grid plug ./index.html` puts a single page live and prints its URL.
 
 ## Examples
 
